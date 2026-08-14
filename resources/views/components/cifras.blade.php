@@ -27,10 +27,10 @@
             <p class="mt-3.5 text-base leading-relaxed text-body-list">&ldquo;Gracias a LUMEGIA pude obtener mi apoyo cuando más lo necesitaba. El proceso fue fácil y me acompañaron en todo momento.&rdquo;</p>
             <div class="mt-5 flex items-center gap-3">
                 <img
-                    src="{{ asset('img/avatar-placeholder.svg') }}"
+                    src="{{ asset('img/avatar.jpg') }}"
                     alt="Cliente satisfecho de LUMEGIA"
                     class="h-12 w-12 flex-none rounded-full object-cover"
-                    width="48" height="48"
+                    width="300" height="300"
                     loading="lazy"
                 >
                 <span class="font-display text-sm font-bold text-navy-700">

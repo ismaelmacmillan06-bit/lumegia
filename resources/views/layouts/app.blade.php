@@ -29,5 +29,7 @@
 </head>
 <body class="font-sans text-navy-900 antialiased bg-white">
     @yield('content')
+
+    <x-whatsapp-flotante />
 </body>
 </html>

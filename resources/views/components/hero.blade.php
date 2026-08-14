@@ -42,10 +42,10 @@
     <div class="relative min-w-0">
         <div class="relative h-[320px] overflow-hidden rounded-3xl bg-pill-blue sm:h-[400px] lg:h-[460px]">
             <img
-                src="{{ asset('img/hero-placeholder.svg') }}"
-                alt="Familia mexicana asesorada por LUMEGIA Soluciones Financieras"
+                src="{{ asset('img/hero.jpg') }}"
+                alt="Asesor de LUMEGIA acompañando a un cliente en su trámite"
                 class="h-full w-full object-cover"
-                width="800" height="460"
+                width="1200" height="1050"
                 loading="lazy"
             >
         </div>

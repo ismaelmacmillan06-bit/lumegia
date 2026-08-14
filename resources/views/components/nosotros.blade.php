@@ -1,10 +1,10 @@
 <section id="nosotros" class="mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
     <div class="relative h-[280px] min-w-0 overflow-hidden rounded-[22px] bg-pill-blue sm:h-[360px] lg:h-[420px]">
         <img
-            src="{{ asset('img/nosotros-placeholder.svg') }}"
+            src="{{ asset('img/nosotros.jpg') }}"
             alt="Equipo de asesores de LUMEGIA Soluciones Financieras"
             class="h-full w-full object-cover"
-            width="640" height="420"
+            width="1200" height="1000"
             loading="lazy"
         >
     </div>

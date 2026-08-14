@@ -17,8 +17,8 @@
             <img
                 src="{{ asset('lumegialogo.png') }}"
                 alt="LUMEGIA Soluciones Financieras"
-                class="block h-10 w-auto mix-blend-multiply sm:h-[46px]"
-                width="180" height="46"
+                class="block h-12 w-auto mix-blend-multiply sm:h-[55px]"
+                width="216" height="55"
             >
         </a>
 
